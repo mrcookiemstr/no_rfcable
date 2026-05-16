@@ -52,7 +52,9 @@ describe("App", () => {
       expect(screen.getByRole("button", { name: /calculate loss/i })).not.toBeDisabled();
     });
 
-    expect(fetchMock).toHaveBeenCalledWith("/cables.json");
+    expect(fetchMock).toHaveBeenCalledWith(
+      `${import.meta.env.BASE_URL}cables.json`
+    );
 
     await user.clear(screen.getByLabelText(/frequency/i));
     await user.type(screen.getByLabelText(/frequency/i), "144");
