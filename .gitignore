@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.claude
+.env.*
+*.log
+*.bak
+__pycache__/
+*.py[cod]
+
+# Dot-prefixed dirs under scripts/ (e.g. .venv, caches)
+scripts/.*/
+scripts/**/.*/

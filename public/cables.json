@@ -1,0 +1,2311 @@
+{
+  "_meta": {
+    "attenuation_unit": "dB/100m",
+    "frequency_unit": "MHz",
+    "last_verified": "2026-05-16"
+  },
+  "h155-belden": {
+    "name": "H155 (Belden)",
+    "manufacturer": "Belden",
+    "type": "H155",
+    "attenuation": {
+      "5": 2.5,
+      "50": 6.9,
+      "100": 9.1,
+      "230": 13.4,
+      "400": 18,
+      "800": 26.1,
+      "862": 27.3,
+      "1000": 29.6,
+      "1350": 34.9,
+      "1750": 40.3,
+      "2150": 46,
+      "2400": 49.1,
+      "3000": 56.3,
+      "4200": 69.1,
+      "4800": 75.1,
+      "5400": 80.8,
+      "6000": 86.5,
+      "3600": 62.9
+    },
+    "data_source": "https://www.mauritz.de/downloads/H155-PVC-Daten_H155-PVC-Data.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5.4,
+      "velocity_factor": 0.8,
+      "impedance": 50,
+      "capacitance_pf_m": 84.0,
+      "dielectric": "FPE",
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -5,
+        50
+      ]
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rf5-satec": {
+    "name": "RF-5 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RF-5",
+    "attenuation": {
+      "1": 0.9,
+      "10": 2.8,
+      "100": 8.9,
+      "200": 12.7,
+      "800": 25.8,
+      "1000": 29,
+      "1600": 39.8,
+      "2000": 41.6,
+      "3000": 51.6,
+      "5200": 69.3,
+      "5800": 73.8
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RF-5.pdf",
+    "power_handling": {
+      "peak_w": 6452,
+      "note": "@ 1 MHz per Satec RF-5 PDF; lower at higher f (e.g. 640 W @ 100 MHz). Conditions: 40°C ambient, 100°C inner conductor."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 5.4,
+      "velocity_factor": 0.78,
+      "impedance": 50,
+      "capacitance_pf_m": 84.0
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rf7-satec": {
+    "name": "RF-7 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RF-7",
+    "attenuation": {
+      "10": 2,
+      "100": 6.4,
+      "200": 9.1,
+      "500": 14.1,
+      "800": 20.9,
+      "1000": 25.9,
+      "1500": 31,
+      "2000": 35,
+      "2500": 39
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RF-7.pdf",
+    "power_handling": {
+      "peak_w": 3270,
+      "note": "@ 10 MHz per Satec RF-7 PDF; e.g. 1025 W @ 100 MHz. 40°C ambient / 100°C inner conductor."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.84,
+      "impedance": 50,
+      "capacitance_pf_m": 80.0
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rf10f-satec": {
+    "name": "RF-10F (Satec)",
+    "manufacturer": "Satec",
+    "type": "RF-10",
+    "attenuation": {
+      "10": 1.2,
+      "100": 3.7,
+      "500": 8.7,
+      "800": 11.3,
+      "1000": 12.8,
+      "2000": 18.9,
+      "2500": 21.4,
+      "5400": 34.2,
+      "5600": 34.8,
+      "5800": 35.4
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RF-10-F.pdf",
+    "power_handling": {
+      "peak_w": 8500,
+      "note": "@ 10 MHz per Satec RF-10 F PDF; e.g. 2645 W @ 100 MHz. 40°C ambient / 100°C inner conductor."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.84,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg316u-satec": {
+    "name": "RG-316U (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG316",
+    "attenuation": {
+      "100": 37,
+      "200": 47,
+      "400": 55,
+      "1000": 102
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/01/RG-316.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 2.49,
+      "velocity_factor": 0.7,
+      "impedance": 50,
+      "weight_kg_per_100m": 1.6
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg174-satec": {
+    "name": "RG-174 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG174",
+    "attenuation": {
+      "10": 9.5,
+      "50": 21.2,
+      "100": 30,
+      "200": 45,
+      "400": 64.9,
+      "500": 73,
+      "800": 93,
+      "1000": 104
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/01/RG-174-MIL-C-17F.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 2.7,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "weight_kg_per_100m": 1.12
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg174premium-satec": {
+    "name": "RG-174 Premium (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG174",
+    "attenuation": {
+      "10": 8.9,
+      "50": 18.2,
+      "100": 24.1,
+      "200": 39.9,
+      "400": 54.7,
+      "800": 68.8,
+      "1000": 93.1
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RG-174-Premium.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 2.9,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "shielding_db_min": 60
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg58premium-satec": {
+    "name": "RG-58 Premium (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG58",
+    "attenuation": {
+      "10": 4.2,
+      "50": 10.5,
+      "100": 15.1,
+      "230": 22.4,
+      "470": 35.6,
+      "860": 49.4,
+      "1000": 54,
+      "1350": 65.9
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RG-58-Premium.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "shielding_db_min": 70
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg58flex-satec": {
+    "name": "RG-58 Flex (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG58",
+    "attenuation": {
+      "10": 4.2,
+      "50": 10.5,
+      "100": 15.1,
+      "230": 22.4,
+      "470": 35.6,
+      "860": 49.4,
+      "1000": 54,
+      "1350": 65.9
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RG-58-FLEX-94.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "shielding_db_min": 70
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg58all-satec": {
+    "name": "RG-58 ALL (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG58",
+    "attenuation": {
+      "50": 8.2,
+      "100": 11.1,
+      "230": 16.3,
+      "470": 24.8,
+      "860": 38.2,
+      "1000": 42.9,
+      "1350": 48.9,
+      "1750": 55.1,
+      "2050": 59.6
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RG-58-ALL.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5,
+      "velocity_factor": 0.78,
+      "impedance": 50,
+      "jacket": "PVC",
+      "shielding_db_min": 80
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg213-satec": {
+    "name": "RG-213 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG213",
+    "attenuation": {
+      "10": 1.8,
+      "100": 6.8,
+      "200": 9,
+      "400": 14.4,
+      "1000": 24.7,
+      "1500": 31.5,
+      "2000": 36.4,
+      "3000": 46.6,
+      "5200": 62,
+      "5800": 67
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/01/RG-213-MIL-C-17F.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "weight_kg_per_100m": 15.7
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg213premium-satec": {
+    "name": "RG-213 Premium (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG213",
+    "attenuation": {
+      "10": 1.7,
+      "50": 4.6,
+      "100": 6.7,
+      "230": 9.8,
+      "470": 15.3,
+      "860": 22.3,
+      "1000": 24.5,
+      "1500": 31.3,
+      "2000": 36.5
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2017/10/RG-213-Premium.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "shielding_db_min": 55
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg142-satec": {
+    "name": "RG-142 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG142",
+    "attenuation": {
+      "100": 11,
+      "200": 15,
+      "400": 23,
+      "1000": 43
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/01/RG-142.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 4.95,
+      "velocity_factor": 0.7,
+      "impedance": 50,
+      "weight_kg_per_100m": 6.8
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg178-satec": {
+    "name": "RG-178 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG178",
+    "attenuation": {
+      "100": 46,
+      "200": 62,
+      "400": 92,
+      "1000": 151
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/01/RG-178.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 1.8,
+      "velocity_factor": 0.7,
+      "impedance": 50,
+      "weight_kg_per_100m": 0.9
+    },
+    "last_verified": "2026-05-16"
+  },
+  "mrc240-satec": {
+    "name": "MRC-240 (Satec)",
+    "manufacturer": "Satec",
+    "type": "CNT240",
+    "attenuation": {
+      "30": 4.4,
+      "150": 9.9,
+      "220": 12,
+      "450": 17.3,
+      "900": 24.8,
+      "1800": 35.6,
+      "2500": 42.4,
+      "5200": 63.3,
+      "5800": 66.8
+    },
+    "data_source": "https://satec.com.pl/wp-content/uploads/2020/03/MRC-240.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 6.1,
+      "velocity_factor": 0.84,
+      "impedance": 50,
+      "capacitance_pf_m": 79.5
+    },
+    "last_verified": "2026-05-16"
+  },
+  "ekh-155": {
+    "name": "EKH-155 (Elektrokabel)",
+    "manufacturer": "Elektrokabel",
+    "type": "H155",
+    "attenuation": {
+      "50": 6.5,
+      "100": 9.3,
+      "230": 14.1,
+      "300": 16.3,
+      "470": 20.7,
+      "600": 23.6,
+      "800": 27.5,
+      "1000": 30.9,
+      "1350": 35.9,
+      "2150": 46.9
+    },
+    "data_source": "https://www.tim.pl/przewod-koncentryczny-50ohm-h155-ywlxpek-1-13-95-4-2-4ghz-elektrokabel-100m/p/0001-00015-61369",
+    "additional_info": {
+      "ext_diameter_mm": 5,
+      "velocity_factor": 0.81,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "andrew-heliax-fsj-1/4": {
+    "name": "Heliax FSJ 1/4\" (Andrew)",
+    "manufacturer": "Andrew",
+    "type": "1/4",
+    "attenuation": {
+      "1": 0.577,
+      "2": 0.816,
+      "10": 1.833,
+      "20": 2.6,
+      "30": 3.192,
+      "50": 4.136,
+      "85": 5.419,
+      "88": 5.516,
+      "100": 5.889,
+      "108": 6.125,
+      "150": 7.25,
+      "174": 7.825,
+      "200": 8.408,
+      "204": 8.495,
+      "300": 10.373,
+      "400": 12.051,
+      "450": 12.817,
+      "460": 12.965,
+      "500": 13.545,
+      "512": 13.715,
+      "600": 14.909,
+      "700": 16.175,
+      "800": 17.362,
+      "824": 17.637,
+      "894": 18.42,
+      "960": 19.134,
+      "1000": 19.556,
+      "1218": 21.738,
+      "1250": 22.044,
+      "1500": 24.326,
+      "1700": 26.038,
+      "1794": 26.813,
+      "1800": 26.862,
+      "2000": 28.455,
+      "2100": 29.227,
+      "2200": 29.984,
+      "2300": 30.727,
+      "2500": 32.174,
+      "2700": 33.576,
+      "3000": 35.602,
+      "3400": 38.183,
+      "3600": 39.428,
+      "3700": 40.041,
+      "3800": 40.647,
+      "3900": 41.247,
+      "4000": 41.841,
+      "4100": 42.429,
+      "4200": 43.012,
+      "4300": 43.59,
+      "4400": 44.163,
+      "4500": 44.73,
+      "4600": 45.293,
+      "4700": 45.852,
+      "4800": 46.405,
+      "4900": 46.955,
+      "5000": 47.5,
+      "6000": 52.747,
+      "8000": 62.37,
+      "8800": 65.974,
+      "10000": 71.173,
+      "12000": 79.393,
+      "14000": 87.172,
+      "15800": 93.872,
+      "16000": 94.601,
+      "18000": 101.745,
+      "1.5": 0.707
+    },
+    "data_source": "https://www.andrew.com/globalassets/digizuite/177994-p360-fsj1-50a-external.pdf",
+    "power_handling": {
+      "peak_w": 6400,
+      "note": "6.4 kW peak per Andrew FSJ1-50A / P360 spec (same series as 1/4\" HELIAX superflex); verify VSWR/ambient in PDF."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 7.36,
+      "velocity_factor": 0.82,
+      "impedance": 50,
+      "capacitance_pf_m": 79.4,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "inner_conductor_mm": 1.905
+    },
+    "last_verified": "2026-05-16"
+  },
+  "h500-belden": {
+    "name": "H500 (Belden)",
+    "manufacturer": "Belden",
+    "type": "H500",
+    "attenuation": {
+      "5": 0.9,
+      "50": 2.9,
+      "100": 4.1,
+      "200": 6,
+      "400": 8.7,
+      "600": 10.9,
+      "800": 12.9,
+      "1000": 14.6,
+      "1350": 17.4,
+      "1750": 20.3,
+      "2150": 23,
+      "2400": 24.6,
+      "5000": 38.9,
+      "10000": 61.7
+    },
+    "data_source": "https://www.belden.com/products/cable/coax-triax-cable/50-ohm-coax-cable/h500c00",
+    "additional_info": {
+      "ext_diameter_mm": 9.8,
+      "velocity_factor": 0.81,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "h1000-belden": {
+    "name": "H1000 (Belden)",
+    "manufacturer": "Belden",
+    "type": "H1000",
+    "attenuation": {
+      "5": 0.8,
+      "50": 2.8,
+      "100": 4,
+      "200": 5.7,
+      "400": 8.4,
+      "600": 10.5,
+      "800": 12.3,
+      "1000": 14,
+      "1350": 16.7,
+      "1750": 19.5,
+      "2150": 22.1,
+      "2400": 23.6,
+      "5000": 37.4,
+      "10000": 59.3
+    },
+    "data_source": "https://catalog.belden.com/techdata/EN/H1000CH_techdata.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.83,
+      "impedance": 50,
+      "capacitance_pf_m": 80.0,
+      "dielectric": "FPE",
+      "jacket": "LSZH",
+      "temperature_range_c": [
+        -30,
+        70
+      ]
+    },
+    "last_verified": "2026-05-16"
+  },
+  "CNT400-andrew": {
+    "name": "CNT-400 (Andrew)",
+    "manufacturer": "Andrew",
+    "type": "CNT-400",
+    "attenuation": {
+      "30": 2.49,
+      "50": 3.18,
+      "150": 4.92,
+      "220": 6.23,
+      "450": 8.86,
+      "900": 12.8,
+      "1500": 16.7,
+      "1800": 18.4,
+      "2000": 19.4,
+      "2400": 21.65,
+      "2500": 22,
+      "3000": 24.6,
+      "4000": 28.87,
+      "4500": 30.84,
+      "5000": 32.81,
+      "5200": 33.46,
+      "5500": 34.78,
+      "5800": 35.76,
+      "6000": 36.42
+    },
+    "data_source": "https://www.andrew.com/globalassets/digizuite/110932-p360-cnt-400-external.pdf",
+    "power_handling": {
+      "peak_w": 16000,
+      "note": "16 kW peak per Amphenol Andrew CNT-400 product specs (conditions in PDF / site; not extrapolated)."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 10.29,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "temperature_range_c": [
+        -40,
+        85
+      ],
+      "inner_conductor_mm": 2.74
+    },
+    "last_verified": "2026-05-16"
+  },
+  "RFA-1/2\"-Draka": {
+    "name": "RFA 1/2\" (Draka)",
+    "manufacturer": "Draka",
+    "type": "RFA 1/2",
+    "attenuation": {
+      "10": 0.665,
+      "30": 1.16,
+      "50": 1.51,
+      "88": 2.01,
+      "100": 2.15,
+      "108": 2.24,
+      "174": 2.86,
+      "200": 3.08,
+      "300": 3.81,
+      "400": 4.43,
+      "450": 4.72,
+      "500": 4.99,
+      "512": 5.06,
+      "600": 5.5,
+      "700": 5.98,
+      "800": 6.43,
+      "850": 6.64,
+      "890": 6.81,
+      "900": 6.85,
+      "950": 7.06,
+      "960": 7.1,
+      "1000": 7.26,
+      "1200": 8.02,
+      "1400": 8.74,
+      "1600": 9.41,
+      "1800": 10,
+      "1900": 10.4,
+      "2000": 10.7,
+      "2200": 11.3,
+      "2400": 11.8,
+      "2600": 12.4,
+      "2800": 12.9,
+      "3000": 13.4,
+      "3400": 14.4,
+      "6000": 20.2,
+      "8800": 25.5
+    },
+    "data_source": "https://web.archive.org/web/20220412003409/http://radio.passus.pl/files/RFA_1_2.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 16,
+      "velocity_factor": 0.88,
+      "impedance": 50,
+      "capacitance_pf_m": 76.0,
+      "dielectric": "PE",
+      "inner_conductor_mm": 4.8
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w": 31800
+    }
+  },
+  "RFA-7/8\"-Draka": {
+    "name": "RFA 7/8\" (Draka)",
+    "manufacturer": "Draka",
+    "type": "RFA 7/8",
+    "attenuation": {
+      "10": 0.348,
+      "30": 0.607,
+      "50": 0.787,
+      "88": 1.05,
+      "100": 1.12,
+      "108": 1.17,
+      "174": 1.49,
+      "200": 1.61,
+      "300": 1.98,
+      "400": 2.31,
+      "450": 2.46,
+      "500": 2.6,
+      "512": 2.63,
+      "600": 2.86,
+      "700": 3.11,
+      "800": 3.34,
+      "850": 3.45,
+      "890": 3.54,
+      "900": 3.56,
+      "950": 3.66,
+      "960": 3.68,
+      "1000": 3.77,
+      "1200": 4.16,
+      "1400": 4.53,
+      "1600": 4.87,
+      "1800": 5.2,
+      "1900": 5.36,
+      "2000": 5.51,
+      "2200": 5.81,
+      "2400": 6.11,
+      "2600": 6.39,
+      "2800": 6.66,
+      "3000": 6.93,
+      "3400": 7.44,
+      "4000": 8.17,
+      "5000": 9.3
+    },
+    "data_source": "https://web.archive.org/web/20240301112805/http://radio.passus.pl/files/RFA_7_8.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 27.8,
+      "velocity_factor": 0.9,
+      "impedance": 50,
+      "capacitance_pf_m": 73.0,
+      "dielectric": "PE",
+      "inner_conductor_mm": 9.3
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w": 92000
+    }
+  },
+  "UltraFlex-7": {
+    "name": "UltraFlex 7 (M&P)",
+    "manufacturer": "M&P",
+    "type": "RGAC7PLUS",
+    "attenuation": {
+      "7": 1.7,
+      "10": 1.9,
+      "14": 2.2,
+      "21": 2.6,
+      "28": 3,
+      "50": 4,
+      "100": 5.8,
+      "144": 6.9,
+      "200": 8.2,
+      "400": 11.8,
+      "430": 12.3,
+      "800": 17.1,
+      "1000": 19.3,
+      "1296": 22.3,
+      "2400": 32.3,
+      "3000": 36.2,
+      "4000": 42.6,
+      "5000": 49.3,
+      "6000": 55.3,
+      "7000": 61.6,
+      "8000": 68.4,
+      "1.8": 1.1,
+      "3.5": 1.3
+    },
+    "data_source": "https://messi.it/dati/immagini/RGAC7PLUS-All1_EN.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.83,
+      "impedance": 50,
+      "capacitance_pf_m": 75.0,
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 4572.0,
+        "3.5": 3393.0,
+        "7": 2714.0,
+        "10": 2286.0,
+        "14": 1974.0,
+        "21": 1670.0,
+        "28": 1448.0,
+        "50": 1086.0,
+        "100": 749.0,
+        "144": 629.0,
+        "200": 530.0,
+        "400": 368.0,
+        "430": 353.0,
+        "800": 254.0,
+        "1000": 225.0,
+        "1296": 195.0,
+        "2400": 134.0,
+        "3000": 120.0,
+        "4000": 102.0,
+        "5000": 88.0,
+        "6000": 79.0,
+        "7000": 71.0,
+        "8000": 63.0
+      }
+    }
+  },
+  "5D-FB-Hansen": {
+    "name": "5D-FB",
+    "manufacturer": "HANSEN",
+    "type": "5D-FB",
+    "attenuation": {
+      "100": 6.3,
+      "150": 7.8,
+      "280": 10.8,
+      "350": 12.1,
+      "400": 13,
+      "800": 18.9,
+      "900": 20.2,
+      "1200": 23.7,
+      "1500": 26.8,
+      "1800": 29.7,
+      "1900": 30.6,
+      "2000": 31.5,
+      "2200": 33.3,
+      "2500": 35.8
+    },
+    "data_source": "https://www.caledonian-cables.co.uk/Coaxia_Cable/50Ohm%20RF/5D-FB.html",
+    "additional_info": {
+      "ext_diameter_mm": 7.5,
+      "velocity_factor": 0.82,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "HyperFlex-5": {
+    "name": "HyperFlex 5 (M&P)",
+    "manufacturer": "M&P",
+    "type": "HYPERFLEX5",
+    "attenuation": {
+      "7": 2.3,
+      "10": 2.6,
+      "14": 3,
+      "21": 3.6,
+      "28": 4.1,
+      "50": 5.5,
+      "100": 8,
+      "144": 9.6,
+      "200": 11.4,
+      "400": 16.3,
+      "430": 17,
+      "800": 23.4,
+      "1000": 26.4,
+      "1296": 30.5,
+      "2400": 42.5,
+      "3000": 48.1,
+      "4000": 56.9,
+      "5000": 65.2,
+      "6000": 72.9,
+      "1.8": 1.4,
+      "3.5": 1.9
+    },
+    "data_source": "https://messi.it/dati/layout/files/cartellaelementi/Hyperflex%205%20-%20Full%20Datasheet%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5.4,
+      "velocity_factor": 0.87,
+      "impedance": 50,
+      "capacitance_pf_m": 74.0,
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -45,
+        70
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 1274.0,
+        "3.5": 987.0,
+        "7": 987.0,
+        "10": 717.0,
+        "14": 620.0,
+        "21": 518.0,
+        "28": 453.0,
+        "50": 338.0,
+        "100": 338.0,
+        "144": 195.0,
+        "200": 195.0,
+        "400": 115.0,
+        "430": 111.0,
+        "800": 111.0,
+        "1000": 71.0,
+        "1296": 62.0,
+        "2400": 44.0,
+        "3000": 39.0,
+        "4000": 33.0,
+        "5000": 33.0
+      }
+    }
+  },
+  "4D-FB": {
+    "name": "4D-FB (ELESUN)",
+    "manufacturer": "ELESUN",
+    "type": "4D-FB",
+    "attenuation": {
+      "200": 9.1,
+      "400": 17.8,
+      "900": 25.2,
+      "1500": 33.4,
+      "2000": 38.6,
+      "2400": 43,
+      "2500": 43.8,
+      "3000": 48.2
+    },
+    "data_source": "https://www.ottocable.com/4D-FB-pd727538188.html",
+    "additional_info": {
+      "ext_diameter_mm": 6.1,
+      "velocity_factor": 0.81,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Trilan-400": {
+    "name": "Trilan 400 (Dipol)",
+    "manufacturer": "Dipol",
+    "type": "Trilan 400",
+    "attenuation": {
+      "30": 2.3,
+      "50": 3,
+      "150": 4.9,
+      "220": 6,
+      "450": 8.7,
+      "900": 12.8,
+      "1500": 17,
+      "1800": 18.8,
+      "2000": 20,
+      "2500": 22.7,
+      "5800": 37.6
+    },
+    "data_source": "https://www.dipol.com.pl/przewod_koncentryczny_50_om_tri-lan_400_wll_pe_fca_2_7-7_2-10_3_100m_E1173_100.htm",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.83,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Trilan-240": {
+    "name": "Trilan 240 (Dipol)",
+    "manufacturer": "Dipol",
+    "type": "Trilan 240",
+    "attenuation": {
+      "30": 4.2,
+      "50": 5.4,
+      "150": 9.2,
+      "220": 11.2,
+      "450": 16.2,
+      "900": 23.3,
+      "1500": 30.7,
+      "1800": 33.9,
+      "2000": 35.9,
+      "2500": 40.6,
+      "5800": 65.2
+    },
+    "data_source": "https://www.dipol.com.pl/przewod_koncentryczny_50_om_tri-lan_240_pe_fca_1_4-3_8-6_1_1m_E1171_1.htm",
+    "additional_info": {
+      "ext_diameter_mm": 6.1,
+      "velocity_factor": 0.81,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "LDF4-50A": {
+    "name": "LDF4-50A (Andrew)",
+    "manufacturer": "Andrew",
+    "type": "LDF4-50A",
+    "attenuation": {
+      "1": 0.211,
+      "2": 0.299,
+      "10": 0.672,
+      "20": 0.954,
+      "30": 1.172,
+      "50": 1.521,
+      "85": 1.995,
+      "88": 2.031,
+      "100": 2.169,
+      "108": 2.256,
+      "150": 2.673,
+      "174": 2.887,
+      "200": 3.103,
+      "204": 3.135,
+      "300": 3.835,
+      "400": 4.462,
+      "450": 4.749,
+      "460": 4.804,
+      "500": 5.021,
+      "512": 5.085,
+      "600": 5.533,
+      "700": 6.009,
+      "800": 6.456,
+      "824": 6.56,
+      "894": 6.855,
+      "960": 7.124,
+      "1000": 7.284,
+      "1218": 8.11,
+      "1250": 8.226,
+      "1500": 9.093,
+      "1700": 9.744,
+      "1794": 10.039,
+      "1800": 10.058,
+      "2000": 10.666,
+      "2100": 10.961,
+      "2200": 11.251,
+      "2300": 11.535,
+      "2500": 12.09,
+      "2700": 12.627,
+      "3000": 13.407,
+      "3400": 14.401,
+      "3600": 14.882,
+      "3700": 15.118,
+      "3800": 15.353,
+      "3900": 15.585,
+      "4000": 15.815,
+      "4100": 16.042,
+      "4200": 16.268,
+      "4300": 16.492,
+      "4400": 16.714,
+      "4500": 16.934,
+      "4600": 17.153,
+      "4700": 17.37,
+      "4800": 17.585,
+      "4900": 17.798,
+      "5000": 18.01,
+      "6000": 20.055,
+      "8000": 23.826,
+      "1.5": 0.259
+    },
+    "data_source": "https://www.andrew.com/globalassets/digizuite/115611-p360-ldf4-50a-external.pdf",
+    "power_handling": {
+      "peak_w": 40000,
+      "note": "40 kW peak per Andrew/CommScope LDF4-50A product page / P360 datasheet (+40°C jacket conditions in vendor tables)."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 15.875,
+      "velocity_factor": 0.88,
+      "impedance": 50,
+      "capacitance_pf_m": 75.8,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "inner_conductor_mm": 4.826
+    },
+    "last_verified": "2026-05-16"
+  },
+  "CNT-600": {
+    "name": "CNT-600 (Andrew)",
+    "manufacturer": "Andrew",
+    "type": "CNT-600",
+    "attenuation": {
+      "30": 1.6,
+      "50": 1.97,
+      "150": 3.2,
+      "220": 3.8,
+      "450": 5.6,
+      "900": 8.2,
+      "1500": 10.8,
+      "1800": 12.1,
+      "2000": 12.8,
+      "2400": 14.44,
+      "2500": 14.8,
+      "3000": 16.4,
+      "4000": 19.36,
+      "4500": 21,
+      "5000": 22.31,
+      "5200": 22.97,
+      "5500": 23.62,
+      "5800": 24.28,
+      "6000": 24.93
+    },
+    "data_source": "https://www.kabeltechnika.pl/dat/kabeltechnika/2348_specyfikacja.pdf",
+    "power_handling": {
+      "peak_w": 40000,
+      "note": "40 kW peak commonly quoted for CommScope CNT-600 (e.g. distributor specs); confirm in current P360 CNT-600 PDF—may differ by revision."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 14.99,
+      "velocity_factor": 0.87,
+      "impedance": 50,
+      "capacitance_pf_m": 76.0,
+      "temperature_range_c": [
+        -40,
+        85
+      ],
+      "inner_conductor_mm": 4.47
+    },
+    "last_verified": "2026-05-16"
+  },
+  "AVA5-50FX": {
+    "name": "AVA5-50FX (Andrew)",
+    "manufacturer": "Andrew",
+    "type": "AVA5-50FX",
+    "attenuation": {
+      "1": 0.108,
+      "2": 0.153,
+      "10": 0.343,
+      "20": 0.487,
+      "30": 0.599,
+      "50": 0.777,
+      "88": 1.039,
+      "100": 1.11,
+      "108": 1.155,
+      "150": 1.369,
+      "174": 1.479,
+      "200": 1.591,
+      "300": 1.968,
+      "400": 2.292,
+      "450": 2.44,
+      "500": 2.581,
+      "512": 2.614,
+      "600": 2.846,
+      "700": 3.093,
+      "800": 3.325,
+      "824": 3.379,
+      "894": 3.533,
+      "960": 3.673,
+      "1000": 3.756,
+      "1250": 4.247,
+      "1500": 4.7,
+      "1700": 5.04,
+      "1800": 5.205,
+      "2000": 5.523,
+      "2100": 5.678,
+      "2200": 5.83,
+      "2300": 5.979,
+      "2500": 6.27,
+      "2700": 6.553,
+      "3000": 6.963,
+      "3400": 7.487,
+      "3700": 7.866,
+      "4000": 8.234,
+      "5000": 9.396,
+      "0.5": 0.076,
+      "1.5": 0.132
+    },
+    "data_source": "https://www.kabeltechnika.pl/dat/kabeltechnika/4379_specyfikacja.pdf",
+    "power_handling": {
+      "peak_w": 91000,
+      "note": "91 kW peak per Andrew AVA5-50FX product listing (same HELIAX 7/8\" class as AVA5-50); confirm conditions in PDF."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 27.99,
+      "velocity_factor": 0.91,
+      "impedance": 50,
+      "capacitance_pf_m": 73.0,
+      "inner_conductor_mm": 9.4488
+    },
+    "last_verified": "2026-05-16"
+  },
+  "HyperFlex-13": {
+    "name": "HyperFlex 13 (M&P)",
+    "manufacturer": "M&P",
+    "type": "HyperFlex 13",
+    "attenuation": {
+      "7": 0.8,
+      "10": 1,
+      "14": 1.1,
+      "21": 1.3,
+      "28": 1.5,
+      "50": 2,
+      "100": 2.8,
+      "144": 3.6,
+      "200": 4.2,
+      "400": 6.1,
+      "430": 6.4,
+      "800": 9,
+      "1000": 10.1,
+      "1296": 11.7,
+      "2400": 16.6,
+      "3000": 18.9,
+      "4000": 22.4,
+      "5000": 25.6,
+      "6000": 28.7,
+      "7000": 31.7,
+      "8000": 34.5,
+      "9000": 37.5,
+      "10000": 40.5,
+      "12000": 46,
+      "1.8": 0.5,
+      "3.5": 0.6
+    },
+    "data_source": "https://messi.it/dati/layout/files/CartellaElementi/Hyperflex%2013%20-%20Full%20Datasheet%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 12.7,
+      "velocity_factor": 0.86,
+      "impedance": 50,
+      "capacitance_pf_m": 75.0,
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 14681.0,
+        "3.5": 12650.0,
+        "7": 9880.0,
+        "10": 8321.0,
+        "12": 200.0,
+        "14": 7130.0,
+        "21": 5732.0,
+        "28": 4962.0,
+        "50": 3873.0,
+        "100": 2795.0,
+        "144": 2396.0,
+        "200": 2150.0,
+        "400": 1486.0,
+        "430": 1435.0,
+        "800": 1022.0,
+        "1000": 907.0,
+        "1296": 786.0,
+        "2400": 552.0,
+        "3000": 487.0,
+        "4000": 410.0,
+        "5000": 358.0,
+        "6000": 320.0,
+        "8000": 266.0
+      }
+    }
+  },
+  "HyperFlex-10": {
+    "name": "HyperFlex 10 (M&P)",
+    "manufacturer": "M&P",
+    "type": "HyperFlex 10",
+    "attenuation": {
+      "7": 1.1,
+      "10": 1.3,
+      "14": 1.5,
+      "21": 1.8,
+      "28": 2,
+      "50": 2.7,
+      "100": 3.9,
+      "144": 4.7,
+      "200": 5.6,
+      "400": 8.3,
+      "430": 8.6,
+      "800": 11.9,
+      "1000": 13.4,
+      "1296": 15.4,
+      "2400": 21.8,
+      "3000": 24.6,
+      "4000": 29.1,
+      "5000": 33.1,
+      "6000": 36.9,
+      "7000": 40.7,
+      "8000": 44.2,
+      "9000": 47.5,
+      "10000": 50.7,
+      "1.8": 0.8,
+      "3.5": 1
+    },
+    "data_source": "https://messi.it/dati/layout/files/CartellaElementi/Hyperflex%2010%20-%20Full%20Datasheet%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.87,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 9927.0,
+        "3.5": 7721.0,
+        "7": 5990.0,
+        "10": 5186.0,
+        "14": 4483.0,
+        "21": 3777.0,
+        "28": 3357.0,
+        "50": 2518.0,
+        "100": 1759.0,
+        "144": 1460.0,
+        "200": 1226.0,
+        "400": 837.0,
+        "430": 808.0,
+        "800": 581.0,
+        "1000": 516.0,
+        "1296": 449.0,
+        "2400": 319.0,
+        "3000": 282.0,
+        "4000": 239.0,
+        "5000": 210.0,
+        "6000": 188.0,
+        "7000": 171.0,
+        "8000": 157.0
+      }
+    }
+  },
+  "ExtraFlex-BURY-10": {
+    "name": "ExtraFlex Bury 10 (M&P)",
+    "manufacturer": "M&P",
+    "type": "ExtraFlex Bury 10",
+    "attenuation": {
+      "7": 1.1,
+      "10": 1.3,
+      "14": 1.5,
+      "21": 1.8,
+      "28": 2,
+      "50": 2.7,
+      "100": 3.9,
+      "144": 4.7,
+      "200": 5.6,
+      "400": 8.3,
+      "430": 8.6,
+      "800": 11.9,
+      "1000": 13.4,
+      "1296": 15.4,
+      "2400": 21.8,
+      "3000": 24.6,
+      "4000": 29.1,
+      "5000": 33.1,
+      "6000": 36.9,
+      "7000": 40.7,
+      "8000": 44.2,
+      "9000": 47.5,
+      "10000": 50.7,
+      "1.8": 0.8,
+      "3.5": 1
+    },
+    "data_source": "https://messi.it/dati/layout/files/CartellaElementi/Extraflex%20Bury%20-%20Full%20Datasheet%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.87,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 9927.0,
+        "3.5": 7721.0,
+        "7": 5990.0,
+        "10": 5186.0,
+        "14": 4483.0,
+        "21": 3777.0,
+        "28": 3357.0,
+        "50": 2518.0,
+        "100": 1759.0,
+        "144": 1460.0,
+        "200": 1226.0,
+        "400": 837.0,
+        "430": 808.0,
+        "800": 581.0,
+        "1000": 516.0,
+        "1296": 449.0,
+        "2400": 319.0,
+        "3000": 282.0,
+        "4000": 239.0,
+        "5000": 210.0,
+        "6000": 188.0,
+        "7000": 171.0,
+        "8000": 157.0
+      }
+    }
+  },
+  "ExtraFlex-BURY-7": {
+    "name": "ExtraFlex Bury 7 (M&P)",
+    "manufacturer": "M&P",
+    "type": "ExtraFlex Bury 7",
+    "attenuation": {
+      "7": 1.7,
+      "10": 1.9,
+      "14": 2.2,
+      "21": 2.6,
+      "28": 3,
+      "50": 4,
+      "100": 5.8,
+      "144": 6.9,
+      "200": 8.2,
+      "400": 11.8,
+      "430": 12.3,
+      "800": 17.1,
+      "1000": 19.3,
+      "1296": 22.3,
+      "2400": 32.3,
+      "3000": 36.2,
+      "4000": 42.6,
+      "5000": 49.3,
+      "6000": 55.3,
+      "7000": 61.6,
+      "8000": 68.4,
+      "1.8": 1.1,
+      "3.5": 1.3
+    },
+    "data_source": "https://messi.it/dati/layout/files/cartellaelementi/extraflex-bury-7-eng-min.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.83,
+      "impedance": 50,
+      "capacitance_pf_m": 75.0,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 4572.0,
+        "3.5": 3393.0,
+        "7": 2714.0,
+        "10": 2286.0,
+        "14": 1974.0,
+        "21": 1670.0,
+        "28": 1448.0,
+        "50": 1086.0,
+        "100": 749.0,
+        "144": 629.0,
+        "200": 530.0,
+        "400": 368.0,
+        "430": 353.0,
+        "800": 254.0,
+        "1000": 225.0,
+        "1296": 195.0,
+        "2400": 134.0,
+        "3000": 120.0,
+        "4000": 102.0,
+        "5000": 88.0,
+        "6000": 79.0,
+        "7000": 71.0,
+        "8000": 63.0
+      }
+    }
+  },
+  "Aircell-5": {
+    "name": "Aircell 5 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Aircell 5",
+    "attenuation": {
+      "5": 1.97,
+      "10": 2.78,
+      "50": 6.28,
+      "100": 8.93,
+      "144": 10.76,
+      "200": 12.74,
+      "300": 15.7,
+      "432": 18.99,
+      "500": 20.49,
+      "800": 26.24,
+      "1000": 29.54,
+      "1296": 33.92,
+      "1500": 36.7,
+      "1800": 40.5,
+      "2000": 42.88,
+      "2400": 47.38,
+      "3000": 53.57,
+      "4000": 62.88,
+      "5000": 71.3,
+      "6000": 78.85,
+      "10000": 106.4
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/6050%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 1.13,
+      "weight_kg_per_100m": 3.5,
+      "shielding_db_min": 90
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Aircell-7": {
+    "name": "Aircell 7 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Aircell 7",
+    "attenuation": {
+      "5": 1.52,
+      "10": 2.09,
+      "50": 4.29,
+      "100": 5.97,
+      "144": 7.22,
+      "200": 8.59,
+      "300": 10.64,
+      "432": 12.92,
+      "500": 13.98,
+      "800": 18.05,
+      "1000": 20.44,
+      "1296": 23.6,
+      "1500": 25.73,
+      "1800": 28.5,
+      "2000": 30.29,
+      "2400": 33.82,
+      "3000": 38.84,
+      "4000": 46.66,
+      "5000": 54.19,
+      "6000": 61.66
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/6070%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 1.9,
+      "weight_kg_per_100m": 7.0,
+      "shielding_db_min": 90
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Ecoflex-5": {
+    "name": "Ecoflex 5 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Ecoflex 5",
+    "attenuation": {
+      "10": 2.66,
+      "20": 3.8,
+      "50": 5.32,
+      "100": 7.6,
+      "144": 8.74,
+      "200": 10.21,
+      "300": 12.83,
+      "432": 16.29,
+      "500": 18.05,
+      "800": 22.9,
+      "1000": 26.13,
+      "1296": 29.93,
+      "1500": 32.59,
+      "1800": 36.39,
+      "2000": 38.95,
+      "2400": 43.23,
+      "3000": 49.4,
+      "4000": 57.95,
+      "5000": 66.03,
+      "6000": 74.1
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/60500%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 5.5,
+      "velocity_factor": 0.8,
+      "impedance": 50,
+      "capacitance_pf_m": 82.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 1.44,
+      "weight_kg_per_100m": 4.2,
+      "shielding_db_min": 85
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Ecoflex-7": {
+    "name": "Ecoflex 7 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Ecoflex 7",
+    "attenuation": {
+      "5": 1.33,
+      "10": 1.88,
+      "50": 3.33,
+      "100": 5.37,
+      "144": 6.08,
+      "200": 7.13,
+      "300": 8.93,
+      "432": 11.4,
+      "500": 12.59,
+      "800": 15.96,
+      "1000": 18.43,
+      "1296": 20.71,
+      "1500": 22.99,
+      "1800": 25.46,
+      "2000": 27.27,
+      "2400": 30.4,
+      "3000": 34.96,
+      "4000": 41.99,
+      "5000": 48.83,
+      "6000": 55.48
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/60700%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 1.9,
+      "weight_kg_per_100m": 7.0,
+      "shielding_db_min": 90
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Ecoflex-10": {
+    "name": "Ecoflex 10 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Ecoflex 10",
+    "attenuation": {
+      "5": 0.76,
+      "10": 1.14,
+      "50": 2.66,
+      "100": 3.8,
+      "144": 4.66,
+      "200": 5.51,
+      "300": 6.94,
+      "432": 8.46,
+      "500": 9.12,
+      "800": 11.88,
+      "1000": 15.49,
+      "1296": 15.68,
+      "1500": 17.01,
+      "1800": 18.91,
+      "2000": 20.14,
+      "2400": 22.42,
+      "3000": 25.37,
+      "4000": 29.55,
+      "5000": 33.44,
+      "6000": 37.05
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/6080%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.2,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 2.85,
+      "weight_kg_per_100m": 12.9,
+      "shielding_db_min": 90
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Ecoflex-15": {
+    "name": "Ecoflex 15 (SSB)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Ecoflex 15",
+    "attenuation": {
+      "5": 0.6,
+      "10": 0.86,
+      "50": 1.96,
+      "100": 2.81,
+      "144": 3.4,
+      "200": 4.05,
+      "300": 5,
+      "432": 6.1,
+      "500": 6.7,
+      "800": 8.6,
+      "1000": 9.8,
+      "1296": 11.4,
+      "1500": 12.4,
+      "1800": 13.8,
+      "2000": 14.6,
+      "2400": 16.2,
+      "3000": 18.3,
+      "4000": 21.6,
+      "5000": 24.6,
+      "6000": 27.5
+    },
+    "data_source": "https://www.ssb.de/download/Kabel/ENG/6090%20ENG.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 14.6,
+      "velocity_factor": 0.85,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "dielectric": "PE",
+      "jacket": "PVC",
+      "inner_conductor_mm": 4.5,
+      "weight_kg_per_100m": 24.5,
+      "shielding_db_min": 90
+    },
+    "last_verified": "2026-05-16"
+  },
+  "belden-9914": {
+    "name": "9914 RG-8/U (Belden)",
+    "manufacturer": "Belden",
+    "type": "9914",
+    "attenuation": {
+      "5": 1.31,
+      "10": 1.64,
+      "50": 3.28,
+      "100": 4.59,
+      "200": 5.9,
+      "400": 8.53,
+      "700": 11.81,
+      "900": 13.45,
+      "1000": 14.44,
+      "1500": 18.04,
+      "1800": 20.01,
+      "2000": 21.32,
+      "2500": 24.61,
+      "3000": 27.23,
+      "4000": 32.48
+    },
+    "data_source": "https://catalog.belden.com/techdata/EN/9914_techdata.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.2,
+      "velocity_factor": 0.82,
+      "impedance": 50,
+      "capacitance_pf_m": 81.4,
+      "dielectric": "FPE",
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -40,
+        80
+      ]
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1": 366.0,
+        "1.5": 293.0,
+        "2": 248.0,
+        "2.5": 215.0,
+        "3": 194.0,
+        "4": 163.0,
+        "200": 894.0,
+        "400": 619.0,
+        "700": 447.0
+      }
+    }
+  },
+  "clf-200-mauritz": {
+    "name": "CLF 200 (Mauritz / Cellflex class)",
+    "manufacturer": "MCE Mauritz Electronics",
+    "type": "CLF 200",
+    "attenuation": {
+      "100": 10.8,
+      "144": 12.9,
+      "432": 22.3,
+      "450": 22.8,
+      "900": 32.6,
+      "1500": 42.4,
+      "1800": 46.6,
+      "2000": 49.3,
+      "2500": 55.4,
+      "5800": 86.5
+    },
+    "data_source": "https://www.mauritz.de/en/coaxial-cables/coaxial-cables-50-ohm/clf-200-low-loss-coax-cable-50-ohm",
+    "additional_info": {
+      "ext_diameter_mm": 4.95,
+      "velocity_factor": 0.82,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "clf-240-mauritz": {
+    "name": "CLF 240 (Mauritz / LMR-240 class)",
+    "manufacturer": "MCE Mauritz Electronics",
+    "type": "CLF 240",
+    "attenuation": {
+      "100": 8.2,
+      "144": 9.8,
+      "432": 16.9,
+      "450": 17.3,
+      "900": 24.8,
+      "1500": 32.4,
+      "1800": 35.2,
+      "2000": 37.7,
+      "2500": 42.4,
+      "6000": 67.6
+    },
+    "data_source": "https://www.mauritz.de/en/coaxial-cables/coaxial-cables-50-ohm/coaxial-cable-clf-240-low-loss",
+    "additional_info": {
+      "ext_diameter_mm": 6.1,
+      "velocity_factor": 0.84,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "h2007-mauritz": {
+    "name": "H 2007 (Mauritz, Belden-type low loss)",
+    "manufacturer": "MCE Mauritz Electronics",
+    "type": "H2007",
+    "attenuation": {
+      "50": 4.75,
+      "100": 6.71,
+      "144": 8.07,
+      "800": 19,
+      "900": 21.5,
+      "1000": 24.9,
+      "1300": 27.1,
+      "1500": 30,
+      "1800": 31.9,
+      "2000": 35.6,
+      "2400": 40.9,
+      "3000": 49.1,
+      "4000": 57.1,
+      "5000": 64.9
+    },
+    "data_source": "https://www.mauritz.de/blog/tabellen/koaxialkabel-dampfung/",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.85,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "ultraflex-7-messi": {
+    "name": "UltraFlex 7 (Messi & Paoloni)",
+    "manufacturer": "Messi & Paoloni",
+    "type": "UltraFlex 7",
+    "attenuation": {
+      "1.8": 1.1,
+      "3.5": 1.3,
+      "7": 1.7,
+      "10": 1.9,
+      "14": 2.2,
+      "21": 2.6,
+      "28": 3,
+      "50": 4,
+      "100": 5.8,
+      "144": 6.9,
+      "200": 8.2,
+      "400": 11.8,
+      "430": 12.3,
+      "800": 17.1,
+      "1000": 19.3,
+      "1296": 22.3,
+      "2400": 32.3,
+      "3000": 36.2,
+      "4000": 42.6,
+      "5000": 49.3,
+      "6000": 55.3,
+      "7000": 61.6,
+      "8000": 68.4
+    },
+    "data_source": "https://messi.it/dati/layout/files/cartellaelementi/sahara-ultraflex7-full-datasheet-eng-min.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 7.3,
+      "velocity_factor": 0.83,
+      "impedance": 50,
+      "capacitance_pf_m": 75.0,
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 4572.0,
+        "3.5": 3393.0,
+        "7": 2714.0,
+        "10": 2286.0,
+        "14": 1974.0,
+        "21": 1670.0,
+        "28": 1448.0,
+        "50": 1086.0,
+        "100": 749.0,
+        "144": 629.0,
+        "200": 530.0,
+        "400": 368.0,
+        "430": 353.0,
+        "800": 254.0,
+        "1000": 225.0,
+        "1296": 195.0,
+        "2400": 134.0,
+        "3000": 120.0,
+        "4000": 102.0,
+        "5000": 88.0,
+        "6000": 79.0,
+        "7000": 71.0,
+        "8000": 63.0
+      }
+    }
+  },
+  "ultraflex-10-messi": {
+    "name": "UltraFlex 10 (Messi & Paoloni)",
+    "manufacturer": "Messi & Paoloni",
+    "type": "UltraFlex 10",
+    "attenuation": {
+      "1.8": 0.7,
+      "3.5": 0.9,
+      "7": 1,
+      "10": 1.2,
+      "14": 1.4,
+      "21": 1.7,
+      "28": 1.9,
+      "50": 2.6,
+      "100": 3.8,
+      "144": 4.6,
+      "200": 5.5,
+      "400": 8.2,
+      "430": 8.5,
+      "800": 11.8,
+      "1000": 13.3,
+      "1296": 15.3,
+      "2400": 21.7,
+      "3000": 24.5,
+      "4000": 29,
+      "5000": 33,
+      "5800": 34.9,
+      "6000": 36.8,
+      "7000": 40.6,
+      "8000": 44.1,
+      "9000": 48.1,
+      "10000": 52,
+      "11000": 55.8,
+      "12000": 59.9
+    },
+    "data_source": "https://messi.it/dati/layout/files/CartellaElementi/ultraflex10-full-datasheet-eng.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.87,
+      "impedance": 50,
+      "capacitance_pf_m": 78.0,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "shielding_db_min": 105
+    },
+    "last_verified": "2026-05-16",
+    "power_handling": {
+      "peak_w_at_mhz": {
+        "1.8": 9927.0,
+        "3.5": 5142.0,
+        "7": 4285.0,
+        "10": 5345.0,
+        "14": 3428.0,
+        "21": 3657.0,
+        "28": 2437.0,
+        "50": 3247.0,
+        "100": 1275.0,
+        "144": 1215.0,
+        "200": 883.0,
+        "400": 610.0,
+        "430": 803.0,
+        "800": 571.0,
+        "1000": 503.0,
+        "1296": 445.0,
+        "2400": 293.0,
+        "3000": 255.0,
+        "4000": 158.0,
+        "5000": 211.0,
+        "6000": 162.0,
+        "7000": 104.0,
+        "8000": 138.0
+      }
+    }
+  },
+  "RG-214": {
+    "name": "RG-214 (Telegärtner)",
+    "manufacturer": "Telegärtner",
+    "type": "RG-214",
+    "attenuation": {
+      "50": 4.5,
+      "100": 6.8,
+      "200": 10.3,
+      "400": 15,
+      "600": 20,
+      "800": 23,
+      "900": 25,
+      "1000": 27,
+      "1200": 30,
+      "1500": 34,
+      "1800": 38,
+      "2000": 40,
+      "2300": 44,
+      "2500": 46,
+      "3000": 51
+    },
+    "data_source": "https://www.kabeltechnika.pl/dat/kabeltechnika/L01002B0000KP.pdf",
+    "additional_info": {
+      "ext_diameter_mm": 10.8,
+      "velocity_factor": 0.66,
+      "impedance": 50,
+      "capacitance_pf_m": 100.0,
+      "jacket": "PVC",
+      "temperature_range_c": [
+        -30,
+        70
+      ]
+    },
+    "last_verified": "2026-05-16"
+  },
+  "RG-216": {
+    "name": "RG-216 / M17/77-RG 216",
+    "manufacturer": "Various (MIL M17/77 class)",
+    "type": "RG-216",
+    "attenuation": {
+      "50": 4.2,
+      "100": 6.2,
+      "200": 9.3,
+      "400": 13.8,
+      "500": 15.5,
+      "600": 17.1,
+      "860": 22.1,
+      "1000": 23.4
+    },
+    "data_source": "https://www.caledonian-cables.co.uk/products/coaxial-cable/M17_RG/RG216.shtml",
+    "additional_info": {
+      "ext_diameter_mm": 10.8,
+      "velocity_factor": 0.66,
+      "impedance": 75
+    },
+    "last_verified": "2026-05-16"
+  },
+  "FSJ4-50B": {
+    "name": "FSJ4-50B (Commscope)",
+    "manufacturer": "Commscope",
+    "type": "1/2 inch",
+    "attenuation": {
+      "1": 0.327,
+      "2": 0.463,
+      "10": 1.044,
+      "20": 1.485,
+      "30": 1.828,
+      "50": 2.377,
+      "85": 3.13,
+      "88": 3.187,
+      "100": 3.406,
+      "108": 3.546,
+      "150": 4.214,
+      "174": 4.558,
+      "200": 4.908,
+      "204": 4.96,
+      "300": 6.095,
+      "400": 7.121,
+      "450": 7.592,
+      "500": 8.042,
+      "512": 8.148,
+      "600": 8.891,
+      "700": 9.683,
+      "800": 10.431,
+      "824": 10.605,
+      "894": 11.101,
+      "960": 11.555,
+      "1000": 11.824,
+      "1218": 13.226,
+      "1250": 13.423,
+      "1500": 14.906,
+      "1700": 16.027,
+      "1794": 16.537,
+      "1800": 16.57,
+      "2000": 17.624,
+      "2100": 18.137,
+      "2200": 18.641,
+      "2300": 19.138,
+      "2500": 20.11,
+      "2700": 21.056,
+      "3000": 22.432,
+      "3400": 24.198,
+      "3700": 25.478,
+      "4000": 26.727,
+      "5000": 30.693,
+      "6000": 34.427,
+      "8000": 41.403,
+      "8800": 44.054,
+      "10000": 47.914,
+      "0.5": 0.231,
+      "1.5": 0.401
+    },
+    "data_source": "https://www.andrew.com/globalassets/digizuite/178000-p360-fsj4-50b-external.pdf",
+    "power_handling": {
+      "peak_w": 22500,
+      "note": "22.5 kW peak at low frequency per Andrew FSJ4-50B product page (decreases with frequency in vendor tables)."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 13.5,
+      "velocity_factor": 0.81,
+      "impedance": 50,
+      "capacitance_pf_m": 82.7,
+      "temperature_range_c": [
+        -40,
+        60
+      ],
+      "inner_conductor_mm": 3.556
+    },
+    "last_verified": "2026-05-16"
+  },
+  "AVA5-50": {
+    "name": "AVA5-50 (Andrew HELIAX 7/8\")",
+    "manufacturer": "Andrew",
+    "type": "AVA5-50",
+    "attenuation": {
+      "1": 0.113,
+      "2": 0.16,
+      "10": 0.359,
+      "30": 0.627,
+      "50": 0.814,
+      "100": 1.162,
+      "150": 1.433,
+      "200": 1.665,
+      "300": 2.059,
+      "400": 2.398,
+      "500": 2.7,
+      "600": 2.977,
+      "800": 3.478,
+      "1000": 3.927,
+      "1218": 4.377,
+      "1500": 4.912,
+      "2000": 5.771,
+      "2500": 6.55,
+      "3000": 7.272,
+      "4000": 8.596,
+      "5000": 9.806
+    },
+    "data_source": "https://www.andrew.com/products/fiber-power-rf-connectivity-accessories/rf-connectivity/coaxial-cables/itemava5-50/",
+    "power_handling": {
+      "peak_w": 91000,
+      "note": "91 kW peak per Andrew AVA5-50 product page (7/8\" HELIAX); verify altitude/VSWR in P360."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 27.99,
+      "velocity_factor": 0.91,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "LDF2-50": {
+    "name": "LDF2-50 (Andrew HELIAX 3/8\")",
+    "manufacturer": "Andrew",
+    "type": "LDF2-50",
+    "attenuation": {
+      "1": 0.332,
+      "10": 1.059,
+      "100": 3.421,
+      "500": 7.947,
+      "1000": 11.554,
+      "2000": 16.97,
+      "5000": 28.809,
+      "10000": 43.894,
+      "12000": 49.209
+    },
+    "data_source": "https://www.andrew.com/products/fiber-power-rf-connectivity-accessories/rf-connectivity/coaxial-cables/itemldf2-50/",
+    "power_handling": {
+      "peak_w": 15600,
+      "note": "15.6 kW peak per Andrew LDF2-50 (3/8\" HELIAX) product page."
+    },
+    "additional_info": {
+      "ext_diameter_mm": 11.18,
+      "velocity_factor": 0.85,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg223-satec": {
+    "name": "RG-223 (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG223",
+    "attenuation": {
+      "50": 9.6,
+      "230": 21.8,
+      "470": 32.5,
+      "860": 45.7,
+      "1000": 50.0
+    },
+    "data_source": "https://satec.com.pl/50-ohm-seria-rg/",
+    "additional_info": {
+      "ext_diameter_mm": 5.36,
+      "velocity_factor": 0.66,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "rg400u-satec": {
+    "name": "RG-400 U (Satec)",
+    "manufacturer": "Satec",
+    "type": "RG400",
+    "attenuation": {
+      "100": 14.4,
+      "400": 31.5,
+      "1000": 48.2
+    },
+    "data_source": "https://satec.com.pl/50-ohm-seria-rg/",
+    "additional_info": {
+      "ext_diameter_mm": 4.95,
+      "velocity_factor": 0.695,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "aircom-premium-ssb": {
+    "name": "Aircom Premium (SSB Electronic)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Aircom Premium",
+    "attenuation": {
+      "5": 0.9,
+      "10": 1.2,
+      "50": 2.6,
+      "100": 3.8,
+      "144": 4.6,
+      "200": 5.5,
+      "300": 6.8,
+      "432": 8.4,
+      "500": 9.0,
+      "1000": 11.88,
+      "2000": 17.0,
+      "2400": 20.0,
+      "12000": 75.0
+    },
+    "data_source": "https://www.mauritz.de/en/coaxial-cables/coaxial-cables-50-ohm/aircom-premium-coaxial-cable-50-ohm",
+    "additional_info": {
+      "ext_diameter_mm": 10.2,
+      "velocity_factor": 0.83,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "Ecoflex-15-Plus": {
+    "name": "Ecoflex 15 Plus (SSB Electronic)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "Ecoflex 15 Plus",
+    "attenuation": {
+      "5": 0.6,
+      "10": 0.86,
+      "50": 1.96,
+      "100": 2.81,
+      "144": 3.4,
+      "200": 4.05,
+      "300": 5.0,
+      "432": 6.1,
+      "500": 6.7,
+      "800": 8.6,
+      "1000": 9.8,
+      "1296": 11.4,
+      "1500": 12.4,
+      "1800": 13.8,
+      "2000": 14.7,
+      "2400": 16.3,
+      "3000": 18.7,
+      "4000": 22.3,
+      "5000": 25.7,
+      "6000": 28.8
+    },
+    "data_source": "https://www.ssb.de/shop/en/coax/coaxial-cables/15-mm/ecoflex-15-plus",
+    "additional_info": {
+      "ext_diameter_mm": 14.6,
+      "velocity_factor": 0.86,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "urm43-belden": {
+    "name": "URM43 (Belden)",
+    "manufacturer": "Belden",
+    "type": "URM43",
+    "attenuation": {
+      "100": 13.0,
+      "200": 18.7,
+      "300": 23.2,
+      "600": 33.8,
+      "1000": 44.6
+    },
+    "data_source": "https://www.belden.com/products/cable/coax-triax-cable/50-ohm-coax-cable/urm43",
+    "additional_info": {
+      "ext_diameter_mm": 5.0,
+      "velocity_factor": 0.66,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "urm67-belden": {
+    "name": "URM67 (Belden)",
+    "manufacturer": "Belden",
+    "type": "URM67",
+    "attenuation": {
+      "100": 6.8,
+      "200": 9.9,
+      "600": 18.6,
+      "1000": 25.2
+    },
+    "data_source": "https://www.belden.com/products/cable/coax-triax-cable/50-ohm-coax-cable/urm67",
+    "additional_info": {
+      "ext_diameter_mm": 10.3,
+      "velocity_factor": 0.66,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "belden-9258": {
+    "name": "Belden 9258 (RG-8X)",
+    "manufacturer": "Belden",
+    "type": "9258",
+    "attenuation": {
+      "10": 3.0,
+      "50": 6.9,
+      "100": 10.2,
+      "400": 21.6,
+      "700": 29.9,
+      "2400": 70.9
+    },
+    "data_source": "https://www.belden.com/products/cable/coax-triax-cable/50-ohm-coax-cable/9258",
+    "additional_info": {
+      "ext_diameter_mm": 6.15,
+      "velocity_factor": 0.82,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  },
+  "clf-100-mauritz": {
+    "name": "CLF 100 (SSB Electronic)",
+    "manufacturer": "SSB-Electronic GmbH",
+    "type": "CLF 100",
+    "attenuation": {
+      "900": 75.0,
+      "1800": 100.0,
+      "2000": 115.0,
+      "2400": 127.0,
+      "5800": 211.0
+    },
+    "data_source": "https://www.mauritz.de/en/coaxial-cables/coaxial-cables-50-ohm/clf-100-coax-cable-50-ohm",
+    "additional_info": {
+      "ext_diameter_mm": 2.8,
+      "velocity_factor": 0.66,
+      "impedance": 50
+    },
+    "last_verified": "2026-05-16"
+  }
+}
